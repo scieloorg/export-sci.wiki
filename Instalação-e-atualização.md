@@ -18,7 +18,7 @@ source /var/www/.virtualenvs/exportsci/bin/activate
 
 4. Instalar as dependências
 ```console
-pip install -r /var/www/.virtualenvs/export-sci/requirements.txt
+pip install -r /var/www/.virtualenvs/exportsci/requirements.txt
 ```
 
 ## Atualização
@@ -26,7 +26,7 @@ pip install -r /var/www/.virtualenvs/export-sci/requirements.txt
 1. Entra na pasta onde deve ser atualizada a aplicação, por exemplo:
 
 ```console
-cd /var/www/.virtualenvs/export-sci
+cd /var/www/.virtualenvs/exportsci
 ```
 
 2. Para atualizar, execute:
@@ -41,5 +41,5 @@ source /var/www/.virtualenvs/exportsci/bin/activate
 
 4. Instalar as dependências
 ```console
-pip install -r /var/www/.virtualenvs/export-sci/requirements.txt
+pip install -r /var/www/.virtualenvs/exportsci/requirements.txt
 ```
